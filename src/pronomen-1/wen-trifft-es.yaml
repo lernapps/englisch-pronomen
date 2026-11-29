@@ -99,9 +99,6 @@ blocks:
             right: them
         explanation: Das Wort folgt der Person, die etwas trifft. Zu jedem Pronomen der ersten Spalte gibt es eines für die zweite Spalte, und das Muster ist nicht überall gleich.
         hint: Frag dich, wen es trifft, und ob die Person ein Junge, ein Mädchen oder mehrere sind.
-        links:
-          - title: Lernlandkarte Englisch · Personalpronomen
-            url: https://lernapps.net/apps/map/englisch/c/personalpronomen/
       - type: single-choice
         id: wen-waehlen-2
         text: Ellie kann ihm (Peter) helfen. Welches Wort fehlt? „Ellie can help ___.“
