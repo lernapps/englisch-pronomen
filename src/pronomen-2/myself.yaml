@@ -124,18 +124,12 @@ blocks:
             correct: false
             info: Von der Schule ist im Text keine Rede.
         explanation: Zeile 2 nennt die Bushaltestelle.
-        links:
-          - title: Lernlandkarte Englisch · Reflexivpronomen
-            url: https://lernapps.net/apps/map/englisch/c/reflexivpronomen/
       - type: true-false
         id: myself-text-2
         text: Peter ist mit den anderen geklettert.
         answer: false
         hint: Lies Zeile 5.
         explanation: Peter war zu jung für die hohe Wand und konnte nicht mit klettern.
-        links:
-          - title: Lernlandkarte Englisch · Reflexivpronomen
-            url: https://lernapps.net/apps/map/englisch/c/reflexivpronomen/
       - type: text
         text: "**Stufe 2 · Belegen mit der Zeile**"
       - type: single-choice
@@ -155,9 +149,6 @@ blocks:
             correct: false
             info: Dort sind alle müde.
         explanation: Suche das Wort hurt.
-        links:
-          - title: Lernlandkarte Englisch · Reflexivpronomen
-            url: https://lernapps.net/apps/map/englisch/c/reflexivpronomen/
       - type: single-choice
         id: myself-text-4
         text: Welche Zeile zeigt, dass sich Sophie selbst Mut macht?
@@ -175,9 +166,6 @@ blocks:
             correct: false
             info: Dort geht es um das Abendessen.
         explanation: Wer spricht dort mit wem?
-        links:
-          - title: Lernlandkarte Englisch · Reflexivpronomen
-            url: https://lernapps.net/apps/map/englisch/c/reflexivpronomen/
       - type: text
         text: "**Stufe 3 · Meinung**"
       - type: open-task
@@ -260,9 +248,6 @@ blocks:
             correct: false
             info: herself ist für ein Mädchen. Peter ist ein Junge.
         explanation: "Dieselbe Person: himself."
-        links:
-          - title: Lernlandkarte Englisch · Reflexivpronomen
-            url: https://lernapps.net/apps/map/englisch/c/reflexivpronomen/
       - type: single-choice
         id: myself-waehlen-2
         text: "Sophie sagt: „Ellie and I are making ___ a pizza.“"
@@ -277,9 +262,6 @@ blocks:
             correct: false
             info: Bei mehreren heißt es ourselves, mit selves.
         explanation: "Wir beide: ourselves."
-        links:
-          - title: Lernlandkarte Englisch · Reflexivpronomen
-            url: https://lernapps.net/apps/map/englisch/c/reflexivpronomen/
       - type: single-choice
         id: myself-waehlen-3
         text: "Ellie sieht Sophie an. Welches Wort passt: „Ellie looks at ___.“ (Sophie)"
@@ -294,9 +276,6 @@ blocks:
             correct: true
             info: her ist für eine andere Person, hier Sophie.
         explanation: "Eine andere Person: her, nicht herself."
-        links:
-          - title: Lernlandkarte Englisch · Reflexivpronomen
-            url: https://lernapps.net/apps/map/englisch/c/reflexivpronomen/
       - type: matching
         id: myself-zuordnen
         text: Welches englische Verb gehört zum deutschen „sich“-Verb? Auf Englisch steht kein Reflexivpronomen.
@@ -313,9 +292,6 @@ blocks:
             right: decide
         explanation: Diese Verben haben im Englischen kein Reflexivpronomen, obwohl das Deutsche „sich“ sagt.
         hint: Das Englische kommt hier ohne ein Wort für „sich“ aus.
-        links:
-          - title: Lernlandkarte Englisch · Reflexivpronomen
-            url: https://lernapps.net/apps/map/englisch/c/reflexivpronomen/
       - type: single-choice
         id: myself-korrigieren
         text: Welcher Satz ist richtig?
@@ -330,9 +306,6 @@ blocks:
             correct: true
             info: hurry braucht hier nichts dazu.
         explanation: Das Verb hurry steht allein.
-        links:
-          - title: Lernlandkarte Englisch · Reflexivpronomen
-            url: https://lernapps.net/apps/map/englisch/c/reflexivpronomen/
       - type: language-task
         id: myself-schreiben
         languages:
@@ -373,9 +346,6 @@ blocks:
         answer: false
         hint: Steht bei feel ein Reflexivpronomen?
         explanation: "Bei feel steht kein Reflexivpronomen: I feel tired."
-        links:
-          - title: Lernlandkarte Englisch · Reflexivpronomen
-            url: https://lernapps.net/apps/map/englisch/c/reflexivpronomen/
       - type: language-task
         id: myself-hoeren
         languages:

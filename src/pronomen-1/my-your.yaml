@@ -105,9 +105,6 @@ blocks:
             right: their
         explanation: Das Wort richtet sich danach, wem etwas gehört. my ist für die sprechende Person, your für die angesprochene, our für Sprecher und andere, their für andere.
         hint: Zu wem gehört es? Gehört es der sprechenden Person, der angesprochenen oder mehreren?
-        links:
-          - title: Lernlandkarte Englisch · Possessivbegleiter
-            url: https://lernapps.net/apps/map/englisch/c/possessivbegleiter/
       - type: single-choice
         id: my-waehlen-1
         text: "Ellie sagt: „Ich kann meine Tasche sehen.“ Welches Wort fehlt? „I can see ___ bag.“"

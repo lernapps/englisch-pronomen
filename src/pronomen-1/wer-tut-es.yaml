@@ -95,9 +95,6 @@ blocks:
           - it
         explanation: Das Pronomen folgt der Person. he ist für einen Jungen, she für ein Mädchen, they für mehrere Personen, we, wenn die sprechende Person dazugehört.
         hint: Frag dich, ob die Person ein Junge oder ein Mädchen ist, ob es mehrere sind und ob die sprechende Person dazugehört.
-        links:
-          - title: Lernlandkarte Englisch · Personalpronomen
-            url: https://lernapps.net/apps/map/englisch/c/personalpronomen/
       - type: single-choice
         id: wer-waehlen-1
         text: Peter kann rennen. Welches Wort fehlt? „___ can run.“

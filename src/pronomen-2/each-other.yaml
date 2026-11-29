@@ -102,18 +102,12 @@ blocks:
             correct: true
             info: "Zeile 2: Amir held the rope for me, sagt Ellie."
         explanation: Ellie erzählt es in Zeile 2.
-        links:
-          - title: Lernlandkarte Englisch · Each other
-            url: https://lernapps.net/apps/map/englisch/c/each-other/
       - type: true-false
         id: each-text-2
         text: Ellie und Amir haben das Klettern bei einem Lehrer gelernt.
         answer: false
         hint: Lies Zeile 5.
         explanation: Sie haben es sich selbst mit Videos beigebracht.
-        links:
-          - title: Lernlandkarte Englisch · Each other
-            url: https://lernapps.net/apps/map/englisch/c/each-other/
       - type: text
         text: "**Stufe 2 · Belegen mit der Zeile**"
       - type: single-choice
@@ -133,9 +127,6 @@ blocks:
             correct: false
             info: Dort geht es um Selfies.
         explanation: Suche das Wort corrected.
-        links:
-          - title: Lernlandkarte Englisch · Each other
-            url: https://lernapps.net/apps/map/englisch/c/each-other/
       - type: single-choice
         id: each-text-4
         text: Welche Zeile zeigt, dass Ellie und Amir jeder ein Foto von sich selbst machen?
@@ -153,9 +144,6 @@ blocks:
             correct: false
             info: Dort spricht Mr Hill.
         explanation: Wer macht das Foto von wem?
-        links:
-          - title: Lernlandkarte Englisch · Each other
-            url: https://lernapps.net/apps/map/englisch/c/each-other/
       - type: text
         text: "**Stufe 3 · Meinung**"
       - type: open-task
@@ -204,9 +192,6 @@ blocks:
             correct: true
             info: "each other: Der Pfeil geht hin und her."
         explanation: "Hin und her: each other."
-        links:
-          - title: Lernlandkarte Englisch · Each other
-            url: https://lernapps.net/apps/map/englisch/c/each-other/
       - type: single-choice
         id: each-waehlen-2
         text: Ellie zeichnet sich selbst und Amir zeichnet sich selbst. „They draw pictures of ___.“
@@ -221,9 +206,6 @@ blocks:
             correct: false
             info: them ist für andere Personen.
         explanation: "Jeder zu sich selbst zurück: themselves."
-        links:
-          - title: Lernlandkarte Englisch · Each other
-            url: https://lernapps.net/apps/map/englisch/c/each-other/
       - type: single-choice
         id: each-waehlen-3
         text: Sophie sieht Peter an, und Peter sieht Sophie an. „They look at ___ and laugh.“
@@ -238,9 +220,6 @@ blocks:
             correct: true
             info: "each other: Sophie sieht Peter an und Peter sieht Sophie an."
         explanation: "Sie sehen einander an: each other."
-        links:
-          - title: Lernlandkarte Englisch · Each other
-            url: https://lernapps.net/apps/map/englisch/c/each-other/
       - type: ordering
         id: each-ordnen
         text: Bringe die Wörter in die richtige Reihenfolge.
@@ -250,9 +229,6 @@ blocks:
           - each other
         explanation: Zuerst steht, wer es tut, dann das Verb, zuletzt each other.
         hint: Wer tut es? Das steht am Anfang.
-        links:
-          - title: Lernlandkarte Englisch · Each other
-            url: https://lernapps.net/apps/map/englisch/c/each-other/
       - type: language-task
         id: each-schreiben
         languages:
@@ -288,9 +264,6 @@ blocks:
         answer: false
         hint: Gehen die Pfeile hin und her oder zu jeder Person zurück?
         explanation: Bei themselves ruft jeder sich selbst an. Einander heißt each other.
-        links:
-          - title: Lernlandkarte Englisch · Each other
-            url: https://lernapps.net/apps/map/englisch/c/each-other/
       - type: single-choice
         id: each-korrigieren
         text: Ellie und Amir sehen einander an. Welcher Satz ist richtig?
@@ -305,9 +278,6 @@ blocks:
             correct: true
             info: "each other: Ellie sieht Amir an und Amir sieht Ellie an."
         explanation: "Einander: each other."
-        links:
-          - title: Lernlandkarte Englisch · Each other
-            url: https://lernapps.net/apps/map/englisch/c/each-other/
       - type: language-task
         id: each-hoeren
         languages:
